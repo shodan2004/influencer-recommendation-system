@@ -36,3 +36,11 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Utility files (development only)
+generate_dataset.py
+prepare_dataset.py
+preprocess.py
+DELIVERY_SUMMARY.md
+QUICKSTART.md
+SETUP_GUIDE.md
